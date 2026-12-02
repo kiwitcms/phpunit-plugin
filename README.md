@@ -1,7 +1,6 @@
 # PHPUnit plugin for Kiwi TCMS
 
 [![Build Status](https://travis-ci.org/kiwitcms/phpunit-plugin.svg?branch=master)](https://travis-ci.org/kiwitcms/phpunit-plugin)
-[![Tidelift](https://tidelift.com/badges/package/packagist/kiwitcms%2Fphpunit-plugin)](https://tidelift.com/subscription/pkg/packagist-kiwitcms-phpunit-plugin?utm_source=packagist-kiwitcms-phpunit-plugin&utm_medium=github&utm_campaign=readme)
 [![Become-a-sponsor](https://opencollective.com/kiwitcms/tiers/sponsor/badge.svg?label=sponsors&color=brightgreen)](https://opencollective.com/kiwitcms#contributors)
 [![Twitter](https://img.shields.io/twitter/follow/KiwiTCMS.svg)](https://twitter.com/KiwiTCMS)
 
